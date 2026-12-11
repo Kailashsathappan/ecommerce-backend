@@ -17,7 +17,7 @@ const product = require("./routes/product");
 
 app.use(
   cors({
-    origin: true,
+    origin: "http://localhost:5173",
     credentials: true,
   }),
 );
@@ -25,7 +25,7 @@ app.use(
 app.use(cookieParser());
 app.use(express.json());
 
-const port = 5000;
+const port = process.env.PORT || 5000;
 
 async function startserver() {
   try {
