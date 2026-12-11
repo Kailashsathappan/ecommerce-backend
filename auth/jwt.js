@@ -16,8 +16,8 @@ const generateToken = (user) => {
 const setTokenCookie = (res, token) => {
   res.cookie("token", token, {
     httpOnly: true,
-    secure: false,
-    sameSite: "lax",
+    secure: true,
+    sameSite: "none",
     maxAge: 24 * 60 * 60 * 1000,
     path: "/",
   });
@@ -27,8 +27,8 @@ const setTokenCookie = (res, token) => {
 const clearTokenCookie = (res) => {
   res.clearCookie("token", {
     httpOnly: true,
-    secure: false,
-    sameSite: "lax",
+    secure: true,
+    sameSite: "none",
     path: "/",
   });
 };
