@@ -17,7 +17,7 @@ const product = require("./routes/product");
 
 app.use(
   cors({
-    origin: "http://localhost:5173",
+    origin: "https://ecommerce-pdt.netlify.app",
     credentials: true,
   }),
 );

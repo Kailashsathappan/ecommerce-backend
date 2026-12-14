@@ -28,7 +28,7 @@ const clearTokenCookie = (res) => {
   res.clearCookie("token", {
     httpOnly: true,
     secure: true,
-    sameSite: "none",
+    sameSite: "none", // using "lax" that block the different api request so we are using "none"
     path: "/",
   });
 };
